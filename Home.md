@@ -6,3 +6,9 @@ Welcome to the politikus wiki!
 
 ### Description
 
+### Photo
+Photo of person, needs to be licensed under.. and be in ratio of ...
+
+### PEPs status
+
+
