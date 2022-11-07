@@ -6,7 +6,7 @@ Welcome to the politikus wiki!
 
 ### Description
 
-Name (lang:alternate names), born on (D MM YYYY), profession, and description related to profession person is most notable for.
+Name (lang:alternate names), profession, and description related to profession person is most notable for.
 
 Kasthuriraani d/o Patto ([Tamil](https://en.wikipedia.org/wiki/Tamil_language): கஸ்தூரி பட்டு, romanized: Kastūri paṭṭu; is a [Malaysian](https://en.wikipedia.org/wiki/Malaysian_people) [politician](https://en.wikipedia.org/wiki/Politician) from the [Democratic Action Party](https://en.wikipedia.org/wiki/Democratic_Action_Party) (DAP), a component party of the [Pakatan Harapan](https://en.wikipedia.org/wiki/Pakatan_Harapan) (PH) opposition coalition
 
