@@ -26,6 +26,9 @@ Refer to [Wikipedia guideline for Biography](https://en.wikipedia.org/wiki/Templ
 
 Photo of person, should be a portrait photo, with aspect ratio of 3:4. All images must be under an open licensed, that is freely usable. Official public domain photos are a good source.
 
+## Organization
+
+...
 
 ### PEPs status
 
