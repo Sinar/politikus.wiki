@@ -34,7 +34,7 @@ Name (lang:alternate names), ideology/political position, and description relate
 
 Example:
 
-The United Malays National Organisation ([Malay](https://en.wikipedia.org/wiki/Malay_language): Pertubuhan Kebangsaan Melayu Bersatu; [Jawi](https://en.wikipedia.org/wiki/Jawi_alphabet): ڤرتوبوهن كبڠساءن ملايو برساتو‎; abbreviated UMNO [ˈʌmnoʊ] (https://en.wikipedia.org/wiki/Help:IPA/English) or less commonly PEKEMBAR), is a [nationalist](https://en.wikipedia.org/wiki/Nationalist) [right-wing](https://en.wikipedia.org/wiki/Right-wing) political party in [Malaysia](https://en.wikipedia.org/wiki/Malaysia). As the oldest continuous national political party within Malaysia (since its inception in 1946), UMNO has once been called Malaysia's "Grand Old Party".
+The United Malays National Organisation ([Malay](https://en.wikipedia.org/wiki/Malay_language): Pertubuhan Kebangsaan Melayu Bersatu; [Jawi](https://en.wikipedia.org/wiki/Jawi_alphabet): ڤرتوبوهن كبڠساءن ملايو برساتو‎; abbreviated UMNO [ʌmnoʊ] (https://en.wikipedia.org/wiki/Help:IPA/English) or less commonly PEKEMBAR), is a [nationalist](https://en.wikipedia.org/wiki/Nationalist) [right-wing](https://en.wikipedia.org/wiki/Right-wing) political party in [Malaysia](https://en.wikipedia.org/wiki/Malaysia). As the oldest continuous national political party within Malaysia (since its inception in 1946), UMNO has once been called Malaysia's "Grand Old Party".
 
 ### Description for non-political party organizations
 
