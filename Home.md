@@ -28,7 +28,25 @@ Photo of person, should be a portrait photo, with aspect ratio of 3:4. All image
 
 ## Organization
 
-...
+### Description for political parties
+
+Name (lang:alternate names), ideology/political position, and description related to political landscape organization is most notable for.
+
+Example:
+
+The United Malays National Organisation ([Malay](https://en.wikipedia.org/wiki/Malay_language): Pertubuhan Kebangsaan Melayu Bersatu; [Jawi](https://en.wikipedia.org/wiki/Jawi_alphabet): ڤرتوبوهن كبڠساءن ملايو برساتو‎; abbreviated UMNO ([/ˈʌmnoʊ/] https://en.wikipedia.org/wiki/Help:IPA/English)) or less commonly PEKEMBAR), is a [nationalist](https://en.wikipedia.org/wiki/Nationalist) [right-wing](https://en.wikipedia.org/wiki/Right-wing) political party in [Malaysia](https://en.wikipedia.org/wiki/Malaysia). As the oldest continuous national political party within Malaysia (since its inception in 1946), UMNO has once been called Malaysia's "Grand Old Party".
+
+### Description for non-political party organizations
+
+Name (lang:alternate names), purpose of formation/existence, and description related to its operations or industries it is most notable for.
+
+Example:
+
+The Majlis Amanah Rakyat (MARA; [Malay](https://en.wikipedia.org/wiki/Malay_language): People's Trust Council) is a [Malaysian](https://en.wikipedia.org/wiki/Malaysia) government agency. It was formed to aid, train, and guide [Bumiputra](https://en.wikipedia.org/wiki/Bumiputra) ([Malays](https://en.wikipedia.org/wiki/Malay_people) and other indigenous Malaysians) in the areas of [business](https://en.wikipedia.org/wiki/Business) and industry. MARA was formed on March 1, 1966 under the Rural and National Development Ministry.
+
+### Logo
+
+Logo of organization should ideally have a square aspect ratio and be of high enough resolution that it does not appear pixelated. All images must be under an open license that is freely usable. Official public domain photos are a good source.
 
 ### PEPs status
 
