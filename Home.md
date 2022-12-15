@@ -78,7 +78,7 @@ In most cases, this can be left blank.
 
 Enter the organization that they are representing. Usually this would be a political party. 
 
-Example: Hannah Yeoh Tseow Suan (Person) has a Minister (Label) membership in the Anwar Ibrahim Cabinet (Organization) as the Youth and Sports Minister (Role) representing the Democratic Action Party (On Behalf Of). See [Membership] (https://politikus.sinarproject.org/organizations/cabinets/anwar-ibrahim-cabinet/minister-23).
+Example: Hannah Yeoh Tseow Suan (Person) has a Minister (Label) membership in the Anwar Ibrahim Cabinet (Organization) as the Youth and Sports Minister (Role) representing the Democratic Action Party (On Behalf Of). See [Membership](https://politikus.sinarproject.org/organizations/cabinets/anwar-ibrahim-cabinet/minister-23).
 
 ## Relationships
 
