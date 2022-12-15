@@ -54,7 +54,31 @@ Logo of organization should ideally have a square aspect ratio and be of high en
 
 To add a Membership, go to the relevant Organization page. On the sidebar, click "Add New" and then "Membership".
 
+### Label
 
+A label is a category or title that gives more context to a person's membership in an organization.
+
+### Role
+
+A role is a function that a person fulfills. 
+
+### Person
+
+Enter the relevant person. Do note that in order to create a Membership, both the relevant organization and person have to exist as their respective Organization and Person page first. 
+
+### Organization
+
+Enter the relevant organization, e.g. GE15 Parliamentary Candidates or Anwar Cabinet.
+
+### Post
+
+In most cases, this can be left blank.
+
+### On Behalf Of
+
+Enter the organization that they are representing. Usually this would be a political party. 
+
+Example: Hannah Yeoh Tseow Suan (Person) has a Minister (Label) membership in the Anwar Ibrahim Cabinet (Organization) as the Youth and Sports Minister (Role) representing the Democratic Action Party (On Behalf Of). See [Membership] (https://politikus.sinarproject.org/organizations/cabinets/anwar-ibrahim-cabinet/minister-23).
 
 ## Relationships
 
