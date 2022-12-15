@@ -28,6 +28,8 @@ Photo of person, should be a portrait photo, with aspect ratio of 3:4. All image
 
 ### PEPs status
 
+A person is considered to be a Politically Exposed Person (PEP) if they are an individual who is or has been entrusted  with prominent public functions, for example, Heads of State or of government, senior politicians, senior government, judicial or military officials, senior executives of state-owned corporations, important political party officials. All Ministers and Deputy Ministers, Members of Parliament (MPs), State EXCOs, and State Assemblypersons (ADUNs) are considered as politically exposed by nature of their position.
+
 ## Organization
 
 ### Description for political parties
