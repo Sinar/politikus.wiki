@@ -26,6 +26,8 @@ Refer to [Wikipedia guideline for Biography](https://en.wikipedia.org/wiki/Templ
 
 Photo of person, should be a portrait photo, with aspect ratio of 3:4. All images must be under an open licensed, that is freely usable. Official public domain photos are a good source.
 
+### PEPs status
+
 ## Organization
 
 ### Description for political parties
@@ -48,25 +50,27 @@ The Majlis Amanah Rakyat (MARA; [Malay](https://en.wikipedia.org/wiki/Malay_lang
 
 Logo of organization should ideally have a square aspect ratio and be of high enough resolution that it does not appear pixelated. All images must be under an open license that is freely usable. Official public domain photos are a good source.
 
-### PEPs status
-
 ## Memberships
+
+To add a Membership, go to the relevant Organization page. On the sidebar, click "Add New" and then "Membership".
+
+
 
 ## Relationships
 
-To add a relationship, go to a Person page of one of the related parties. On the sidebar, click "Add New" and then "Relationship".
+To add a relationship, go to the relevant Person page. On the sidebar, click "Add New" and then "Relationship".
 
 ### Types of Relationship
 
- * Spouse - A [spouse](https://en.wikipedia.org/wiki/Spouse) is a [significant other](https://en.wikipedia.org/wiki/Significant_other) in a [marriage](https://en.wikipedia.org/wiki/Marriage). In certain contexts, it can also apply to a [civil union](https://en.wikipedia.org/wiki/Civil_union) or [common-law marriage](https://en.wikipedia.org/wiki/Common-law_marriage).
- * Parent - 
- * Sibling
- * Cousin
- * Business Partner
- * Associate - 
- * Romantic Partner
- * Employer 
- * Subordinate - 
+ * Spouse - A [spouse](https://en.wikipedia.org/wiki/Spouse) is a [significant other](https://en.wikipedia.org/wiki/Significant_other) in a [marriage](https://en.wikipedia.org/wiki/Marriage) that is legally bound. In certain contexts, it can also apply to a [civil union](https://en.wikipedia.org/wiki/Civil_union) or [common-law marriage](https://en.wikipedia.org/wiki/Common-law_marriage).
+ * Parent - A [parent](https://en.wikipedia.org/wiki/Parent) is a caregiver or caretaker of their offspring. Parents can be biological, adoptive, or added into the family by remarriage of another parent, e.g. stepmothers/stepfathers. 
+ * Sibling - A [sibling](https://en.wikipedia.org/wiki/Sibling) is a relative that shares at least one parent with the subject. This can be through biological means e.g. full siblings or half siblings, remarriage e.g. step-siblings, or adoption e.g. adoptive siblings. 
+ * Cousin - A [cousin](https://en.wikipedia.org/wiki/Cousin) is a relative that shares a grandparent with the subject.
+ * Business Partner - A [business partner](https://en.wikipedia.org/wiki/Business_partner) is someone with whom the subject has entered into a business agreement or a legally binding contract with. 
+ * Associate - An associate is someone with whom the subject has a known but undefined relationship with. Friends and acquaintances would fall under this relationship type. 
+ * Romantic Partner - A romantic partner is someone with whom the subject has a romantic relationship that is not legally bound.
+ * Employer - An [employer](https://simple.wikipedia.org/wiki/Employer#:~:text=Employer.%20From%20Simple%20English%20Wikipedia%2C%20the%20free%20encyclopedia.,and%20of%20salary%20if%20he%20is%20paid%20) is someone who hires the subject, offering wages/salary in exchange for the subject's labor or services.
+ * Subordinate - A [subordinate](https://en.wiktionary.org/wiki/subordinate#Adjective) is someone who is under the authority of the subject in an organization, including but not limited to a direct report. 
 
 ### Relationship Name
 
