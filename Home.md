@@ -54,13 +54,25 @@ Logo of organization should ideally have a square aspect ratio and be of high en
 
 ## Relationships
 
-To add relationship, add ...
+To add a relationship, go to a Person page of one of the related parties. On the sidebar, click "Add New" and then "Relationship".
 
 ### Types of Relationship
 
- * Spouse - ...
- * Business Associate - ...
- * Subordinate - ...
+ * Spouse - A [spouse](https://en.wikipedia.org/wiki/Spouse) is a [significant other](https://en.wikipedia.org/wiki/Significant_other) in a [marriage](https://en.wikipedia.org/wiki/Marriage). In certain contexts, it can also apply to a [civil union](https://en.wikipedia.org/wiki/Civil_union) or [common-law marriage](https://en.wikipedia.org/wiki/Common-law_marriage).
+ * Parent - 
+ * Sibling
+ * Cousin
+ * Business Partner
+ * Associate - 
+ * Romantic Partner
+ * Employer 
+ * Subordinate - 
+
+### Relationship Name
+
+The relationship name should be written as relationship type of the other person. 
+
+Example: Nurul Izzah Anwar is listed as [Daughter of Wan Azizah Wan Ismail](https://politikus.sinarproject.org/persons/nurul-izzah-anwar/daughter-of-wan-azizah-wan-ismail). 
 
 ## Citations
 
